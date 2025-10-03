@@ -1,0 +1,7 @@
+streamlit
+langchain
+faiss-cpu
+langchain-openai
+langchain-groq   # if Groq SDK wrapper exists
+pypdf
+python-docx
